@@ -2,7 +2,7 @@
 
 # Hi, I'm Jebisha Thapa 
 
-### Backend Developer in Training • Python · DSA · Web Development
+### • Python · DSA · Cpp
 
 Building scalable logic & clean terminal architectures — driven by data pipelines and system automation.
 
@@ -14,7 +14,7 @@ Building scalable logic & clean terminal architectures — driven by data pipeli
 
 ```console
 ┌──────────────────────────────────────┐
-│ 💻 whoami                               
+│ 💻 whoami                            
 ├──────────────────────────────────────┤
 $ location
 Kathmandu, Nepal
@@ -30,7 +30,7 @@ $ learning
 
 $ building
 • unit-conversion-toolkit
-• To-do List 
+• C++ projects
 • Javascript projects
 • auditor
 
